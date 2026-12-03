@@ -78,7 +78,7 @@ Current research topics are related to **novel tools for electronics**, **digita
 [Myung Jin Kim](https://sites.google.com/view/kimmj/home) (2025)
 <br>Postdoctoral Researcher at _ETRI, Korea_
 
-[Seungwoo Je](http://www.seungwooje.com) (2022)
+[Seungwoo Je](https://www.immersivedesignresearch.com/seungwoo) (2022)
 <br>Assistant Professor at _SUSTech, China_
 
 [Joongi Shin](https://www.joongishin.com) (2021)
