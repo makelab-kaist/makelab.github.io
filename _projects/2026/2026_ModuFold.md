@@ -11,8 +11,8 @@ authors: [Guhn Lee, Jaewon You, Haeri Kim, Andrea Bianchi]
 equal_authors: [Guhn Lee, Jaewon You]
 
 # Paper links
-# pdf: LeeGuhn_ ModuFold_SCF26.pdf # put file in the directory FILES
-# doi: https://doi.org/
+pdf: LeeGuhn_ModuFold_SCF26.pdf # put file in the directory FILES
+doi: https://doi.org/10.1145/3828643.3858022
 video: LmSezU7nByY?si=w_0EsWDmzbq7Wd7M
 ---
 
