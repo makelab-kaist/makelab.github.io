@@ -52,11 +52,11 @@ No. We welcome students from a wide range of majors, including design, architect
 
 Here are a few that I personally like:
 
-- [The Craftsman](https://www.goodreads.com/book/show/1931426.The_Craftsman)
 - [Sketching User Experiences](https://www.goodreads.com/book/show/980280)
 - [The reflective practitioner](https://www.goodreads.com/book/show/134454)
 - [Frame Innovation](https://www.goodreads.com/book/show/23461421)
 - [Design Thinking](https://www.goodreads.com/book/show/11528708)
+- [The Craftsman](https://www.goodreads.com/book/show/1931426.The_Craftsman)
 
 ### Ph.D. program
 
