@@ -82,7 +82,7 @@ Current research topics are related to **novel tools for electronics**, **digita
 <br>Assistant Professor at _SUSTech, China_
 
 [Joongi Shin](https://www.joongishin.com) (2021)
-<br>Postdoctoral researcher at _Aalto University, Finland_
+<br>Assistant Professor at _National Yang Ming Chiao Tung University (NYCU), Taiwan_
 
 [Yoonji Kim](http://www.yoonji-kim.com) (2020)
 <br>Assistant professor at _Chung-Ang University, Korea_
